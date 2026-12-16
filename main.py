@@ -1,6 +1,6 @@
-# Outage status entry: calm, funny, under 140 chars.
+# Outage status entry, revised: calm night-shift line.
 import os
-ENTRY = "3:04 a.m.: production is down, coffee is up, and the fix is already closer than your alarm. Stay in bed — we've got this shift."
+ENTRY = "3 a.m. update: the site is napping, the engineers are not, and the fix is already warming up. Sleep well — we've got the night shift."
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt","w",encoding="utf-8") as f:
     f.write(ENTRY+"\n")
